@@ -1,0 +1,9 @@
+# ==========================================
+# ⚡ SHOCK ABSORBER DEPENDENCIES (FastAPI + RabbitMQ)
+# ==========================================
+
+fastapi==0.104.1         # The core asynchronous API framework
+uvicorn==0.24.0          # The ASGI server to run FastAPI
+pika==1.3.2              # To connect Python with CloudAMQP (RabbitMQ)
+python-dotenv==1.0.0     # To securely load the .env file (RABBITMQ_URL)
+requests==2.31.0         # For testing API endpoints (optional but good to have)
